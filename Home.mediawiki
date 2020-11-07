@@ -1,0 +1,13 @@
+Da der Code (noch) ziemlich dilettantisch ist, funktioniert dieser nur, wenn alle Dateien genauso abgelegt werden, wie im Folgenden beschrieben.
+
+# Export der Bestandskonten aus dem Kassenprogramm:
+## Button rechts neben „Drucken“ klicken
+## Dateiformat: csv
+## Wichtig: "Zahlenformat wie in Bericht" auswählen!
+## Benennung
+### avk
+### gbk
+### hk
+## Ablageort: Der Ordner „AutoKasse“ auf dem Server (direkt im "AV-Ämter" Ordner, nicht im xxx ordner oder sonstwo)
+# Starten des Programms: Doppelklick auf die Datei „_click_here“ in eben diesem Ordner
+# Erstellte Bestandskonten werden als Datei „output.xlsx“ im oben genannten Ordner gespeichert.
